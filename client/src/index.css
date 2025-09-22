@@ -84,10 +84,13 @@
   }
 
   .gradient-text {
+    color: hsl(152, 81%, 32%); /* Fallback color */
     background: linear-gradient(135deg, hsl(152, 81%, 32%), hsl(152, 100%, 25%));
+    background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
-    background-clip: text;
+    display: inline-block;
+    background-size: 100%;
   }
 
   .animate-fade-in {
