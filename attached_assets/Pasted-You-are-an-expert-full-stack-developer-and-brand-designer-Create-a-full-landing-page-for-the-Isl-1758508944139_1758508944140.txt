@@ -1,0 +1,54 @@
+You are an expert full-stack developer and brand designer.  
+Create a full landing page for the Islamic chatbot app **AskDeen** using Next.js + TailwindCSS.  
+
+# 1. App Identity
+- Name: AskDeen
+- Tagline: “Guidance from an Islamic perspective, anytime.”
+- Tone: Respectful, modern, minimal, trustworthy.
+- Branding: Use the logo (crescent + chat bubble), green/white/gold theme.
+
+# 2. Page Layout
+Landing page should include the following sections:
+
+## a) Hero Section
+- Large logo + app name.
+- Tagline under the name.
+- Call-to-action button: **Start Asking** → link to `/chat`.
+
+## b) About Section
+- Title: “What is AskDeen?”
+- Short description:  
+  *“AskDeen is an AI-powered assistant that provides answers from an Islamic perspective. It cites Qur’an, Hadith, and classical sources where possible. AskDeen is designed for educational purposes and is not a substitute for a qualified scholar.”*
+
+## c) Features Section
+- Grid with icons for:
+  - 📖 Qur’an & Hadith references
+  - 🕌 Multi-madhhab perspectives
+  - 🔒 Privacy-focused
+  - ⚖️ Scholar escalation option
+  - 🌍 Multilingual support (English, Arabic, Malay, Urdu)
+
+## d) Disclaimer Section
+- Prominent box with respectful styling:
+  *“AskDeen provides educational Islamic perspectives only. For binding religious rulings (fatāwā), always consult a qualified scholar.”*
+
+## e) Screenshots / Demo Section
+- Placeholder card to showcase chat UI.
+
+## f) Scholar Review Section
+- Highlight that users can “Submit to Scholar Review” and AskDeen will involve human scholars for complex or sensitive questions.
+
+## g) Call to Action Section
+- Invite users to try the app.
+- Button: **Start Chatting with AskDeen**.
+
+## h) Footer
+- Links: About, Contact, Privacy Policy.
+- Small text: “© 2025 AskDeen. All rights reserved.”
+
+# 3. Technical
+- Use Next.js 14 with App Router.
+- Style with TailwindCSS (emerald green, white, gold).
+- Components should be responsive, mobile-friendly, and minimal.
+- Add smooth fade-in animations for sections using Framer Motion.
+- Export favicon + logo assets.

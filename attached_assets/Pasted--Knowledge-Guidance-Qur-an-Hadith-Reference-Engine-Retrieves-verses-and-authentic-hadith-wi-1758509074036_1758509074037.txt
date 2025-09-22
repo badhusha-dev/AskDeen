@@ -1,0 +1,63 @@
+🔹 Knowledge & Guidance
+
+Qur’an & Hadith Reference Engine – Retrieves verses and authentic hadith with proper citations.
+
+Multi-Madhhab Support – Let users choose their school of thought (Hanafi, Shafi‘i, Maliki, Hanbali, Ja‘fari).
+
+Tafsir & Fiqh Summaries – Provide explanations from classical and modern scholars.
+
+Daily Ayah/Hadith – A rotating feature showing a daily reminder with explanation.
+
+Topic Explorer – Browse topics (e.g., prayer, fasting, zakat, marriage, business ethics).
+
+🔹 Personalization
+
+Language Options – English, Arabic, Urdu, Malay, etc.
+
+Voice Input & Output – Users can ask questions with speech and hear responses read aloud.
+
+Saved Questions – Bookmark or save answers for later.
+
+Personal Study Journal – Export selected answers as a study guide (PDF/Doc).
+
+🔹 Community & Scholar Integration
+
+Submit to Scholar Review – Escalate sensitive questions to qualified scholars.
+
+Scholarly Notes – Some answers can include commentary from recognized scholars.
+
+Community Voting – Users can upvote/downvote answers (helps refine AI outputs).
+
+Report & Feedback – Users can flag answers that may need correction.
+
+🔹 Utility Features
+
+Prayer Times Integration – Fetch user’s prayer times by location.
+
+Qibla Finder – Simple compass pointing to Qibla.
+
+Islamic Calendar – Hijri date with reminders for special days (Ramadan, Eid, Ashura, etc.).
+
+Zakat Calculator – Simple calculator to help estimate zakat obligations.
+
+Fasting Tracker – Helps users track missed fasts and qada.
+
+🔹 Safety & Trust
+
+Confidence Indicator – Answers labeled as High / Medium / Low confidence.
+
+Advisory Labeling – All responses clearly marked as Advisory, not a fatwa.
+
+Sensitive Topic Warning – For issues like marriage, divorce, inheritance, or medical ethics, encourage consulting a scholar.
+
+Data Privacy Mode – Allow anonymous use without logging personal data.
+
+🔹 Premium / Future Expansion
+
+Ask Scholar (Live) – Premium feature: direct chat with registered scholars.
+
+Multi-device Sync – Save chats and access across devices.
+
+Learning Mode – Interactive quizzes about Qur’an & Hadith knowledge.
+
+AI Tafsir Explorer – Deep-dive mode to explore tafsir of any verse in different schools.
