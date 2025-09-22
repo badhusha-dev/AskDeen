@@ -44,7 +44,7 @@ export default function Header() {
               Features
             </button>
             <button 
-              onClick={() => scrollToSection("contact")}
+              onClick={() => scrollToSection("footer")}
               className="text-muted-foreground hover:text-foreground transition-colors"
               data-testid="button-nav-contact"
             >
@@ -91,7 +91,7 @@ export default function Header() {
                 Features
               </button>
               <button 
-                onClick={() => scrollToSection("contact")}
+                onClick={() => scrollToSection("footer")}
                 className="text-muted-foreground hover:text-foreground transition-colors text-left"
                 data-testid="button-mobile-contact"
               >

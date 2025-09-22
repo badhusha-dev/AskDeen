@@ -12,7 +12,7 @@ const scrollToSection = (id: string) => {
 
 export default function Footer() {
   return (
-    <footer className="bg-foreground text-background py-16">
+    <footer id="footer" className="bg-foreground text-background py-16">
       <div className="container mx-auto px-4">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
